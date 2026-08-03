@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bce8f4"/>
+      <stop offset="1" stop-color="#eff9dd"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="38" fill="url(#sky)"/>
+  <circle cx="480" cy="110" r="58" fill="#ffd85b"/>
+  <g fill="#fff" opacity=".88">
+    <ellipse cx="125" cy="115" rx="78" ry="34"/>
+    <circle cx="94" cy="91" r="39"/>
+    <circle cx="145" cy="83" r="48"/>
+  </g>
+  <path d="M0 445C120 345 215 390 320 420c110 31 177-45 280-91v271H0Z" fill="#9fd47d"/>
+  <path d="M0 510c134-79 225-26 336-8 102 16 164-26 264-71v169H0Z" fill="#65b86f"/>
+  <g transform="translate(215 190)">
+    <path d="M75 80C4 31-19 89 15 143c36 2 69-18 81-42M185 80c70-49 94 9 60 63-36 2-69-18-81-42" fill="#b5e7ef" stroke="#6dbbc8" stroke-width="7"/>
+    <path d="M106 54 92 17M154 54l17-37" stroke="#443e4b" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="89" cy="10" r="10" fill="#ffda55" stroke="#443e4b" stroke-width="5"/>
+    <circle cx="174" cy="10" r="10" fill="#ffda55" stroke="#443e4b" stroke-width="5"/>
+    <ellipse cx="130" cy="123" rx="73" ry="82" fill="#ffdf58" stroke="#443e4b" stroke-width="7"/>
+    <circle cx="103" cy="111" r="10" fill="#38323e"/>
+    <circle cx="157" cy="111" r="10" fill="#38323e"/>
+    <path d="M108 147c15 18 31 18 45 0" fill="none" stroke="#443e4b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M83 172c32 16 63 16 95 0" fill="none" stroke="#d0a329" stroke-width="11" stroke-linecap="round" opacity=".58"/>
+  </g>
+  <g font-family="sans-serif" font-size="68">
+    <text x="52" y="500">🌷</text>
+    <text x="455" y="515">🌻</text>
+    <text x="350" y="555">🌼</text>
+  </g>
+</svg>
